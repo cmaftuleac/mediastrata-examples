@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mediastrata": {
+      "url": "https://mediastrata.pro/mcp",
+      "headers": { "Authorization": "Bearer msk_..." }
+    }
+  }
+}

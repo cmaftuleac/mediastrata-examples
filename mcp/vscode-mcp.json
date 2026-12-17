@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "mediastrata": {
+      "type": "http",
+      "url": "https://mediastrata.pro/mcp"
+    }
+  }
+}
